@@ -1,0 +1,183 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8c5dd 0%, #b0d4ed 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.title {
+  position: absolute;
+  top: 40px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  margin-top: 40px;
+}
+
+.leftSection {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.rightSection {
+  flex: 1;
+  background: linear-gradient(135deg, #c9a5e0 0%, #d8b5f0 100%);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.formGroup {
+  margin-bottom: 25px;
+}
+
+.formGroup label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #f8f8f8;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #5555ff;
+  background-color: white;
+}
+
+.tipButtons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tipButton {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  background-color: #f8f8f8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tipButton:hover {
+  border-color: #5555ff;
+}
+
+.tipButton.active {
+  background-color: #5555ff;
+  color: white;
+  border-color: #5555ff;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+}
+
+.checkboxLabel input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #5555ff;
+}
+
+.calculateButton {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: 2px solid #5555ff;
+  background-color: white;
+  color: #5555ff;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.calculateButton:hover {
+  background-color: #f0f0ff;
+}
+
+.resultBox {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.resultLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.resultValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.resetButton {
+  width: 100%;
+  padding: 14px;
+  background-color: white;
+  color: #666;
+  font-weight: 600;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.resetButton:hover {
+  background-color: #f8f8f8;
+  border-color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    margin-top: 60px;
+  }
+
+  .tipButtons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
